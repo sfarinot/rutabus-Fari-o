@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RutaBus - Horarios</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Ruta<span>Bus</span></div>
+        <nav>
+            <a href="index.html">Rutas</a>
+            <a href="horarios.html" class="active">Horarios</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Consulta tu horario</h1>
+        <p class="subtitle">Elige la ruta y el día que necesitas.</p>
+
+        <div class="form-group">
+            <label for="ruta">Ruta</label>
+            <select id="ruta">
+                <option>Ruta 1 – Campus a Centro</option>
+                <option>Ruta 2 – Campus a Terminal</option>
+                <option>Ruta 3 – Campus a Mercado</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="dia">Día</label>
+            <select id="dia">
+                <option>Lunes</option>
+                <option>Martes</option>
+                <option>Miércoles</option>
+                <option>Jueves</option>
+                <option>Viernes</option>
+                <option>Sábado</option>
+            </select>
+        </div>
+
+        <button type="button">Ver horario</button>
+
+        <div class="resultado-box">
+            <strong>Ruta 1 · Campus – Centro</strong><br>
+            Sale a las 06:30 y llega a las 07:15.
+        </div>
+    </main>
+
+    <footer>
+        RutaBus · Prototipo del taller de Control de versiones
+    </footer>
+
+</body>
+</html>
